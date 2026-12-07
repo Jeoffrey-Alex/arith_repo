@@ -2,6 +2,6 @@
 
 int sub(int a,int b)
 {
-    int subt=a+b;
+    int subt=a-b;
     return subt;
 }
